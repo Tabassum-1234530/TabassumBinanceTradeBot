@@ -1,0 +1,2 @@
+ - Initialization of variables such as api key and api secret are mentioned in __init__.py file.
+ - We are creating a new python file named Client to which takes initialized values from init file. 
